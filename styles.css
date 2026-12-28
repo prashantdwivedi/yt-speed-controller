@@ -179,12 +179,6 @@ html[dark] .subscribe-placement .yt-custom-speed-input {
   border-color: rgba(255, 255, 255, 0.3);
 }
 
-/* Fix for YouTube's player controls */
-.ytp-right-controls {
-  display: flex !important;
-  align-items: center !important;
-}
-
 /* Additional force for width auto - try multiple approaches */
 .ytp-button.yt-speed-controller-container {
   width: auto !important;
